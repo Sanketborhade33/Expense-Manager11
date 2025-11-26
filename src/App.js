@@ -8,7 +8,7 @@ import ExpenseDetails from "./pages/ExpenseDetails";
 const App = () => {
   const [expenses, setExpenses] = useState([]);
 
-  // ✅ Load once when app starts
+  
   useEffect(() => {
     try {
       const stored = localStorage.getItem("expenses");
@@ -25,7 +25,7 @@ const App = () => {
   const addExpense = (newExpense) => {
     const updatedExpenses = [...expenses, newExpense];
     setExpenses(updatedExpenses);
-    localStorage.setItem("expenses", JSON.stringify(updatedExpenses)); // Save instantly
+    localStorage.setItem("expenses", JSON.stringify(updatedExpenses)); 
   };
 
   return (
